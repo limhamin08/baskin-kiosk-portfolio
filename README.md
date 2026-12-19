@@ -130,7 +130,7 @@ Toss Pay QR 결제 화면을 구성하고, 결제수단 선택부터 QR 결제 �
 ## 🔗 관련 링크
 
 - 👥 [팀 프로젝트 전체 저장소](https://github.com/SyOoOnee/javawork)
-- 🎬 시연 영상: 화질 개선 후 추가 예정
+- 🎬 [프로젝트 시연 영상](https://youtube.com/shorts/hqSCLEE7sEo?feature=share)
 
 ---
 
